@@ -107,6 +107,9 @@ main{
 .avaliacao{
     width: 100%;
 }
+.avaliacao{
+    color: var(--text-light);;
+}
 
 @media (max-width: 768px) {
   

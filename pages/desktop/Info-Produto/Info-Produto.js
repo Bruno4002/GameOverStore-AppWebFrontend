@@ -38,19 +38,19 @@ export class InfoProduto extends HTMLElement {
             <h2>AVALIAÇÃO DOS CLIENTES</h2>
             <div class="avaliacao">
 
-              <h4>João S.</h4>
+              <h4>João S.⭐⭐⭐⭐⭐</h4>
               <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
 
             </div>
             <div class="avaliacao">
 
-              <h4>João S.</h4>
+              <h4>João S.⭐⭐⭐⭐⭐</h4>
               <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
 
             </div>
             <div class="avaliacao">
 
-              <h4>João S.</h4>
+              <h4>João S.⭐⭐⭐⭐⭐</h4>
               <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
 
             </div>

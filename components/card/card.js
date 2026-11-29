@@ -12,7 +12,7 @@ template.innerHTML = `
 
 class CardComponent extends HTMLElement {
   static get observedAttributes() {
-    return ['title', 'subtitle'];
+    return ['title', 'subtitle','subtitle'];
   }
 
   constructor() {
