@@ -16,8 +16,10 @@
     width: 40%;
 }
 
-/* .logo{
-} */
+.logo{
+    width: 300px;
+    
+}
 
 main{
     height: 100%;
@@ -104,4 +106,72 @@ main{
 
 .avaliacao{
     width: 100%;
+}
+
+@media (max-width: 768px) {
+  
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 90%;
+    padding: 1vw;
+    padding-bottom: 90px;
+}
+
+.carrossel{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.info-produto{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* text-align: center; */
+    padding: 2vw;
+    color: white;
+    gap: 2vh;
+}
+
+.valor{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    gap: 1vh;
+    height: 20%;
+}
+
+.button{
+    font-size: 20px !important ;
+    
+}
+
+.valor p{
+    font-size: 35px;
+}
+
+.stats{
+    font-size: 13px;
+}
+
+
+.logo{
+    width: 100px;
+    
+}
+
+.avaliacoes{
+font-size: 13px;
+
+}
+
 }

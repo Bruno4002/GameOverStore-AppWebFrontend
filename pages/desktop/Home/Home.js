@@ -13,25 +13,25 @@ export class Home extends HTMLElement {
           <h1>Em alta</h1>
             <div class="cards-grid">
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
 
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
 
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
           </div>
@@ -41,23 +41,23 @@ export class Home extends HTMLElement {
           <h1>Promoções</h1>
             <div class="cards-grid">
               <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
               <app-card>
-                <img class="img-card" src="../../../assets/images/SpiderMan2.webp" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/SpiderMan2.webp" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
               <app-card>
-                <img class="img-card" src="../../../assets/images/CrimsonDesert.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/CrimsonDesert.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
               <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
               <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
           </div>
@@ -67,24 +67,24 @@ export class Home extends HTMLElement {
           <h1>Lançamentos</h1>
             <div class="cards-grid">
                 <app-card>
-                  <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                  <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                   <p>Teste</p>
                 </app-card>
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
 
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
                <app-card>
-                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" height="350" width="310"> 
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <p>Teste</p>
               </app-card>
           </div>

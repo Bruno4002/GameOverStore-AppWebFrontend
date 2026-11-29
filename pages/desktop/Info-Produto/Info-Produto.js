@@ -12,11 +12,11 @@ export class InfoProduto extends HTMLElement {
             <img "carousel-item" src="../../../assets/images/GTA-6-Paisagem.png" alt="Spider Man 2 banner">
             <img "carousel-item" src="../../../assets/images/GTA-6-Prota.jpg" alt="Crimson Desert banner">
           </app-carouselinfo>
-          <img class="logo" src="../../../assets/images/GTA-6-Logo.png" alt="Game Logo" width="300">
+          <img class="logo" src="../../../assets/images/GTA-6-Logo.png" alt="Game Logo">
         </div>
         <div class="info-produto">
           <h1>GTA VI</h1>
-          <div>
+          <div class="stats">
             <p>⭐ 4,8 | 1,2 mil avaliações | 🎮 Ação • Aventura • Mundo aberto</p>
           </div>
           <div class="container-desc">
@@ -35,7 +35,7 @@ export class InfoProduto extends HTMLElement {
           </div>
           <div class="avaliacoes">
 
-            <h2>Avaliação dos clientes</h2>
+            <h2>AVALIAÇÃO DOS CLIENTES</h2>
             <div class="avaliacao">
 
               <h4>João S.</h4>

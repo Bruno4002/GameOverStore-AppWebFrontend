@@ -16,10 +16,23 @@
     object-fit: cover;
     object-position: top;
     padding: 0;
+    height: 310px;
 }
 
 @media (max-width: 768px) {
   
-   
+   .img-card{
+    width: 100%;         
+    margin: 0;           
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+    height: 70px;
+}
+
+.cards{
+    margin-bottom: 2vh;
+    padding: 1vw;
+}
 
 }
