@@ -16,7 +16,7 @@
 
 .logoloja {
   display: block;
-  max-width: 220px;
+  max-width: 300px;
   width: 60%;
   height: auto;
   margin: 0 auto;
@@ -57,16 +57,26 @@
   padding: 0.75rem;
 }
 
+.auth-notice {
+  color: #dce0e6;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
 @media (max-width: 768px) {
   .login-page {
     min-height: calc(100dvh - 40px);
   }
 }
 .botao {
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 12px 24px;
   background-color: #0066cc;
   color: #ffffff;
+  text-align: center;
   text-decoration: none; /* Remove o sublinhado do link */
   border-radius: 6px;
   font-family: sans-serif;
@@ -76,4 +86,17 @@
 
 .botao:hover {
   background-color: #004c99; /* Escurece ao passar o mouse */
+}
+
+@media (max-width: 480px) {
+  .main form .submitinput,
+  .main form .botao {
+    align-self: center;
+    width: 85%;
+    max-width: 320px;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0.65rem 1rem;
+    font-size: 0.9rem;
+  }
 }
