@@ -1,21 +1,22 @@
 export class Login extends HTMLElement {
   connectedCallback() {
-    document.addEventListener("DOMContentLoaded", function () {
-    document.querySelector("app-header").style.display = "none";
-    document.querySelector("app-footer").style.display = "none";
-});
     this.innerHTML = `
-      <main>
-      <img src="assets/images/Logo.png" alt="Logo da loja GameOverStore">
-	<div>
-	<label for="email">E-mail</label>
-	<input type="email" placeholder="Digite um email" id="email" required>
-	<label for="senha">Senha</label>
-	<input id="inputsenha"type="password" placeholder="Digite sua senha" id="senha" required>
-	<input type="submit" value="Entrar">
-	<button></button>
-	</div>
-      </main>
+  <link rel="stylesheet" href="./pages/desktop/Login/login.css">
+
+  <section class="login-page">
+  <main class="main">
+  <img src="assets/images/Logo.png" alt="Logo da loja GameOverStore" class="logoloja" >
+	<form>
+	<label class="loginlabel" for="email" style="color:white">E-mail</label>
+	<input class="logininput" type="email"  placeholder="Digite um email" id="email" required">
+	<label class="loginlabel" for="senha" style="color:white">Senha</label>
+	<input class="logininput" type="password" placeholder="Digite sua senha" id="senha" required>
+	<input class="submitinput" type="submit" value="Entrar">
+  <a href="#/cadastro" class="botao">Ir para outra página</a>
+	</form>
+  </main>
+  </section>
     `;
   }
 }
+

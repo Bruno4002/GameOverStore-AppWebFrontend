@@ -1,1 +1,1 @@
-export { Home } from './Home.js';
+export { Cadastro } from './Cadastro.js';

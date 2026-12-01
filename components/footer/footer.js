@@ -3,9 +3,7 @@ template.innerHTML = `
   <link rel="stylesheet" href="${new URL('./footer.css', import.meta.url).href}">
   <footer>
     <div class="content">
-      <p>Footer Components</p>
-      <p>...</p>
-      <p>&copy; 2026 WebComponents Project. Todos os direitos reservados.</p>
+      <p>&copy; 2026 GameOver Store. Todos os direitos reservados.</p>
     </div>
   </footer>
 `;

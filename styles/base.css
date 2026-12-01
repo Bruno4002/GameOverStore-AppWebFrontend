@@ -12,8 +12,12 @@ body {
   padding: 0;
   font-family: Arial, Helvetica, sans-serif;
   min-height: 100vh;
-  display: grid;
-  grid-template-rows: min-content 1fr min-content;
+  display: flex;
+  flex-direction: column;
+}
+
+#app {
+  flex: 1;
 }
 
 .page{

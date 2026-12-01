@@ -1,50 +1,23 @@
-export class Home extends HTMLElement {
+export class Cadastro extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
-      <main>
-        <app-carousel>
-          <img "carousel-item" src="../../../assets/images/GTA6.jpg" alt="GTA 6 banner" > 
-          <img "carousel-item" src="../../../assets/images/SpiderMan2.webp" alt="Spider Man 2 banner" > 
-          <img "carousel-item" src="../../../assets/images/CrimsonDesert.jpg" alt="Crimson Desert banner" > 
-        </app-carousel>
+  <link rel="stylesheet" href="./pages/desktop/Cadastro/cadastro.css">
 
-        <div class="cards-grid">
-          <app-card>
-            <span slot="title">Card Design A</span>
-            <p>Um componente totalmente isolado visualmente, garantindo que o CSS não sofra interferências externas. Design
-              moderno e limpo.</p>
-          </app-card>
-
-          <app-card>
-            <span slot="title">Card Design B</span>
-            <p>Utilizando a flexibilidade dos slots, este card pode receber variados tipos de conteúdo. É muito mais
-              dinâmico agora.</p>
-          </app-card>
-
-          <app-card>
-            <span slot="title">Card Design C</span>
-            <p>Perfeito para exibir produtos, resumos de artigos, perfis de usuários e muito mais.</p>
-          </app-card>
-        </div>
-
-        <app-article>
-          <span slot="title">Web Components</span>
-          <span slot="meta">Publicado por: </span>
-
-          <p>Os Web Components são um conjunto de diferentes tecnologias que permitem a criação de elementos customizados e
-            reutilizáveis — com suas funcionalidades encapsuladas longe do resto do código — e a sua utilização em
-            aplicações web.</p>
-
-          <h2>Por que usar?</h2>
-          <p>Um dos maiores problemas no desenvolvimento front-end é a colisão de CSS e scripts. O <b>Shadow DOM</b> resolve
-            esse problema encapsulando a estrutura e os estilos.</p>
-
-          <h2>Templates e Slots</h2>
-          <p>Ao utilizarmos a tag <code>&lt;template&gt;</code>, garantimos que a marcação é processada de forma eficiente
-            na memória do navegador. Já os <code>&lt;slot&gt;</code> nos permitem injetar o conteúdo HTML desejado nos
-            componentes dinamicamente.</p>
-        </app-article>
-      </main>
+  <section class="cadastro-page">
+  <main class="main">
+  <img src="assets/images/Logo.png" alt="Logo da loja GameOverStore" class="logoloja" >
+	<form>
+	<label class="loginlabel" for="email" style="color:white">E-mail</label>
+	<input class="logininput" type="email"  placeholder="Digite um email" id="email" required">
+	<label class="loginlabel" for="senha" style="color:white">Senha</label>
+	<input class="logininput" type="password" placeholder="Digite sua senha" id="senha" required>
+    <input class="logininput" type="password" placeholder="Digite sua senha novamente" id="rSenha" required>
+	<input class="submitinput" type="submit" value="Entrar">
+  <a href="Cadastro" class="botao">Ir para outra página</a>
+	</form>
+  </main>
+  </section>
     `;
   }
 }
+
