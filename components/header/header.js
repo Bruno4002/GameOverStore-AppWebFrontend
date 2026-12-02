@@ -7,11 +7,11 @@ template.innerHTML = `
       <div class="menu-icon">☰</div>
       <div class="main-content">
         <ul class="links">
-          <li><a href="#home-page">INÍCIO</a></li>
-          <li><a href="#carrinho">CARRINHO</a></li>
-          <li><a href="#biblioteca">BIBLIOTECA</a></li>
-          <li><a href="#sobre-nos">SOBRE NÓS</a></li>
-          <li><a href="#perfil">PERFIL</a></li>
+          <li><a href="#/home-page">INÍCIO</a></li>
+          <li><a href="#/carrinho">CARRINHO</a></li>
+          <li><a href="#/biblioteca">BIBLIOTECA</a></li>
+          <li><a href="#/sobre-nos">SOBRE NÓS</a></li>
+          <li><a href="#/perfil">PERFIL</a></li>
         </ul>
         <input class="search" type="text" placeholder="Buscar jogos..">
       </div>

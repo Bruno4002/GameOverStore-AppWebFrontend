@@ -1,0 +1,230 @@
+.store-name {
+    font-size: 14px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.mini-logo {
+    margin-left: auto;
+
+    width: 42px;
+
+    text-align: center;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    line-height: 8px;
+
+    text-shadow: 1px 1px 2px #000;
+}
+
+.mini-logo .over {
+    color: #e63333;
+
+    font-size: 11px;
+}
+
+.mini-logo small {
+    font-size: 5px;
+
+    display: block;
+
+    line-height: 6px;
+}
+
+
+
+.main-container {
+    min-height: calc(100vh - 57px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding-top: 58px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+
+.main-logo {
+    
+    align-items: center;
+
+    margin-bottom: 34px;
+
+}
+
+.main-logo .over {
+    color: #e83333;
+
+    font-size: 30px;
+
+    text-shadow:
+        2px 2px 0 #6b1616,
+        0 0 2px #000;
+}
+
+.main-logo small {
+    display: block;
+
+    font-size: 11px;
+
+    line-height: 10px;
+
+    color: #e5e5e5;
+}
+
+.participantes{
+
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: var(---text-light) ;
+    font-size: 15px;
+    align-items: center;
+}
+.participantes h2{
+
+    color: white ;
+}
+
+.history-card {
+    width: 395px;
+
+    min-height: 160px;
+
+    background: #12589d;
+
+    border: 1px solid #2d83d6;
+
+    border-radius: 13px;
+
+    padding: 23px 28px;
+
+    position: relative;
+
+    z-index: 2;
+
+    box-shadow:
+        inset 0 0 20px rgba(85, 170, 255, 0.05);
+}
+
+
+/* TÍTULO */
+
+.history-card h1 {
+    text-align: center;
+
+    font-size: 20px;
+
+    margin-bottom: 22px;
+}
+
+
+/* TEXTO */
+
+.history-card p {
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    text-align: center;
+
+    font-weight: 500;
+
+    color: #e7edf5;
+}
+
+
+/* LINHA */
+
+.line {
+    width: 100%;
+
+    height: 1px;
+
+    background-color: rgba(66, 150, 220, 0.7);
+
+    margin: 17px 0 11px;
+}
+
+
+/* MISSÃO */
+
+.history-card .mission {
+    color: #45e62c;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .store-name {
+        font-size: 12px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 7px;
+    }
+
+    .search-box {
+        width: 130px;
+    }
+
+    .search-box input {
+        width: 105px;
+    }
+
+    .history-card {
+        width: 75%;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+
+    .store-name {
+        font-size: 10px;
+    }
+
+    .search-box {
+        margin-left: auto;
+
+        width: 120px;
+    }
+
+    .main-container {
+        padding-top: 70px;
+    }
+
+    .history-card {
+        width: 88%;
+    }
+
+    .main-logo {
+        margin-bottom: 35px;
+    }
+}

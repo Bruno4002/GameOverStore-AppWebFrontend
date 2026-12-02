@@ -8,65 +8,130 @@
 </head>
 
 <body>
-  <main>
+  <main class="container">
 
-    <div class="main-content">
-      <div class="container">
-        <div class="carrossel">
-          <app-carouselinfo>
-            <img "carousel-item" src="../../../assets/images/GTA6.jpg" alt="Game banner">
-            <img "carousel-item" src="../../../assets/images/SpiderMan2.webp" alt="Spider Man 2 banner">
-            <img "carousel-item" src="../../../assets/images/CrimsonDesert.jpg" alt="Crimson Desert banner">
-          </app-carouselinfo>
-        </div>
-        <div class="info-produto">
-          <img src="../../../assets/images/Crimson_Desert_Logo.png" alt="Game Logo" width="300">
-          <div>
-            <p>⭐ 4,8 | 1,2 mil avaliações | 🎮 Ação • Aventura • Mundo aberto</p>
-          </div>
-          <div class="container-desc">
+        <h1>Perfil do Jogador</h1>
 
-            <h3>Explore o vasto continente de Pywel em uma aventura épica e inesquecível.</h3>
-            <p>Embarque em uma jornada por um mundo aberto deslumbrante, repleto de histórias, batalhas épicas e
-              escolhas
-              que moldam o seu destino.</p>
 
-          </div>
-          <div class="valor">
+        <!-- PERFIL -->
+        <section class="profile-card">
 
-            <p>R$ 350,55</p>
-            <p class="button">Adicionar ao carrinho</p>
-
-          </div>
-          <div class="avaliacoes">
-
-            <h2>Avaliação dos clientes</h2>
-            <div class="avaliacao">
-
-              <h4>João S.</h4>
-              <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
-
+            <div class="avatar">
+                <img src="../../../assets/images/Logo.png" alt="Avatar do jogador">
             </div>
-            <div class="avaliacao">
+            
+            <div class="player-info">
 
-              <h4>João S.</h4>
-              <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
+                <div class="player-name">
+                    PlayerOne_BR
 
-            </div>
-            <div class="avaliacao">
+                    <span class="level">
+                        NÍVEL 42 — MESTRE
+                    </span>
+                </div>
 
-              <h4>João S.</h4>
-              <p>“Gráficos incríveis e uma história muito envolvente. Excelente mundo aberto!”</p>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>127</strong>
+                        <span>Jogos</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>89</strong>
+                        <span>Conquistas</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>1.2k</strong>
+                        <span>Horas</span>
+                    </div>
+
+                </div>
 
             </div>
 
-          </div>
-        </div>
-      </div>
-    </div>
+        </section>
 
 
-  </main>
+        <!-- PARTE INFERIOR -->
+        <section class="bottom">
+
+            <!-- JOGOS RECENTES -->
+            <div class="recent-games">
+
+                <h2>Meus Jogos Recentes</h2>
+
+                <div class="games">
+
+                    <div class="game-card">
+
+                        <img src="img/crimson-desert.jpg"
+                            alt="Crimson Desert">
+
+                        <p>Crimson Desert</p>
+
+                    </div>
+
+
+                    <div class="game-card">
+
+                        <img src="img/red-dead-2.jpg"
+                            alt="Red Dead 2">
+
+                        <p>Red Dead 2</p>
+
+                    </div>
+
+
+                    <div class="game-card">
+
+                        <img src="img/spider-man.jpg"
+                            alt="Spider Man">
+
+                        <p>Spider Man</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMAÇÕES DA CONTA -->
+            <div class="account">
+
+                <h2>Informações da Conta</h2>
+
+                <div class="account-card">
+
+                    <div class="row">
+                        <span>Email</span>
+                        <strong>playerone@game.com</strong>
+                    </div>
+
+                    <div class="line"></div>
+
+                    <div class="row">
+                        <span>Membro desde</span>
+                        <strong>Dezembro 2023</strong>
+                    </div>
+
+                    <div class="line"></div>
+
+                    <div class="row">
+                        <span>Plano</span>
+                        <strong class="premium">Premium</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
 </body>
 
 </html>
