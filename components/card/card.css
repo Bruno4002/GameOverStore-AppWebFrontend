@@ -17,6 +17,7 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
+  text-align: left;
 }
 
 .card:hover {
@@ -47,6 +48,10 @@ a{
   justify-content: flex-start;
 }
 
+.card-body p{
+  margin: 0;
+}
+
 ::slotted(p) {
   margin: 0 0 1rem 0;
 }
@@ -59,7 +64,13 @@ a{
   :host {
   display: block;
   width: 17%;
-  height: 20vh;
+  height: 12vh;
   text-align: center;
 }
+.card-body {
+  line-height: 1.6;
+  height: 50%;
+  justify-content: flex-start;
+}
+
 }

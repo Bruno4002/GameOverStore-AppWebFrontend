@@ -1,7 +1,17 @@
 .cards{
     margin-top: 8vh;
     padding: 2vw;
+    font-size: 20px;
 }
+
+.cards p{
+    padding-left: 1vw;
+}
+
+.cards h4{
+    padding-left: 1vw;
+}
+
 .cards-grid{
     display: flex;
     flex-direction: row;
@@ -16,10 +26,24 @@
     object-fit: cover;
     object-position: top;
     padding: 0;
+    height: 310px;
 }
 
 @media (max-width: 768px) {
   
-   
+   .img-card{
+    width: 100%;         
+    margin: 0;           
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+    height: 70px;
+}
+
+.cards{
+    margin-bottom: 2vh;
+    padding: 1vw;
+    font-size: 8px;
+}
 
 }
