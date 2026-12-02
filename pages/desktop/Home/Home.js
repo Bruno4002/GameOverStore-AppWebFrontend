@@ -23,7 +23,7 @@ export class Home extends HTMLElement {
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
@@ -31,21 +31,21 @@ export class Home extends HTMLElement {
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
@@ -58,35 +58,35 @@ export class Home extends HTMLElement {
               <app-card>
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
               <app-card>
               
                 <img class="img-card" src="../../../assets/images/SpiderMan2.webp" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
               <app-card>
               
                 <img class="img-card" src="../../../assets/images/CrimsonDesert.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
               <app-card>
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
               <app-card>
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
@@ -96,17 +96,18 @@ export class Home extends HTMLElement {
         <div class="cards">
           <h1>Lançamentos</h1>
             <div class="cards-grid">
-                <app-card>
+              <app-card>
                 
-                  <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                  <h4>GTA IV</h4>
-                <h4pogo</p>
+                <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
+                <h4>GTA VI</h4>
+                <p>R$ 350,55</p>
                 
-                </app-card>
+                
+              </app-card>
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
@@ -114,21 +115,21 @@ export class Home extends HTMLElement {
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
                <app-card>
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
-                <h4>GTA IV</h4>
+                <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
