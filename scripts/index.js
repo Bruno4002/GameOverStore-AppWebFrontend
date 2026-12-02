@@ -6,6 +6,7 @@ import { Carouselinfo } from '../components/carousel-info/index.js';
 import { Article } from '../components/article/index.js';
 import { Home } from '../pages/desktop/Home/index.js';
 import { InfoProduto } from '../pages/desktop/Info-Produto/Info-Produto.js';
+import { Carrinho } from '../pages/desktop/Carrinho/index.js';
 
 // Central Registration of Web Components
 customElements.define('app-header', Header);
@@ -18,6 +19,7 @@ customElements.define('app-article', Article);
 // Pages
 customElements.define('page-home', Home);
 customElements.define('info-produto', InfoProduto);
+customElements.define('page-carrinho', Carrinho);
 
 // Roteador
 const app = document.getElementById('app');
@@ -26,6 +28,7 @@ const routes = {
   '': '<page-home></page-home>',
   '#/': '<page-home></page-home>',
   '#/produto': '<info-produto></info-produto>',
+  '#carrinho': '<page-carrinho></page-carrinho>',
 };
 
 function router() {

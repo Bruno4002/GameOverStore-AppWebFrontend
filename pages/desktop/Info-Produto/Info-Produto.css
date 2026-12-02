@@ -75,6 +75,9 @@ main{
 } */
 
 .button{
+    border: 0;
+    color: inherit;
+    font-family: inherit;
     font-size: 18px;
     text-align: center;
     height: 7vh;

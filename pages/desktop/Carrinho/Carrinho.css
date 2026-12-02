@@ -1,0 +1,58 @@
+.pagina-carrinho {
+  width: min(100% - 2rem, 48rem);
+  margin: 2rem auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  display: grid;
+  gap: 1.25rem;
+  color: white;
+  background-color: var(--color-darkblue);
+  border: 1px solid var(--color-border);
+  border-radius: 15px;
+}
+
+.pagina-carrinho .estado-carrinho {
+  color: var(--text-light);
+}
+
+.pagina-carrinho .resumo-carrinho {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pagina-carrinho .miniatura-jogo {
+  flex-shrink: 0;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.pagina-carrinho .acoes-carrinho:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pagina-carrinho button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  color: inherit;
+  background-color: var(--color-button);
+  font: inherit;
+  cursor: pointer;
+}
+
+.pagina-carrinho a {
+  justify-self: start;
+  text-decoration: underline;
+}
+
+.pagina-carrinho .finalizacao-carrinho:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
