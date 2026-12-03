@@ -8,130 +8,59 @@
 </head>
 
 <body>
-  <main class="container">
+  <main>
 
-        <h1>Perfil do Jogador</h1>
+    <div class="main-content">
+      <div class="container">
+        <div class="carrossel">
+          <app-carouselinfo>
+            <img "carousel-item" src="../../../assets/images/GTA6.jpg" alt="Game banner">
+            <img "carousel-item" src="../../../assets/images/GTA-6-Paisagem.png" alt="Spider Man 2 banner">
+            <img "carousel-item" src="../../../assets/images/GTA-6-Prota.jpg" alt="Crimson Desert banner">
+          </app-carouselinfo>
+          <img class="logo" src="../../../assets/images/GTA-6-Logo.png" alt="Game Logo">
+        </div>
+        <div class="info-produto">
+          <h1>GTA VI</h1>
+          <div class="stats">
+            <p>Aventura • Mundo Aberto • RPG de Ação</p>
+          </div>
+          <div class="container-desc">
 
+            <h3>Explore o vasto continente de Pywel em uma aventura épica e inesquecível.</h3>
+            <p>Embarque em uma jornada por um mundo aberto deslumbrante, repleto de histórias, batalhas épicas e
+              escolhas
+              que moldam o seu destino.</p>
 
-        <!-- PERFIL -->
-        <section class="profile-card">
+          </div>
+          <div class="secao-inicial">
 
-            <div class="avatar">
-                <img src="../../../assets/images/Logo.png" alt="Avatar do jogador">
-            </div>
-            
-            <div class="player-info">
+            <button type="button" class="button">Jogar</button>
+            <button type="button" class="button" id="conf">Configurações</button>
 
-                <div class="player-name">
-                    PlayerOne_BR
-
-                    <span class="level">
-                        NÍVEL 42 — MESTRE
-                    </span>
-                </div>
-
-
-                <div class="stats">
-
-                    <div class="stat">
-                        <strong>127</strong>
-                        <span>Jogos</span>
-                    </div>
-
-                    <div class="stat">
-                        <strong>89</strong>
-                        <span>Conquistas</span>
-                    </div>
-
-                    <div class="stat">
-                        <strong>1.2k</strong>
-                        <span>Horas</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PARTE INFERIOR -->
-        <section class="bottom">
-
-            <!-- JOGOS RECENTES -->
-            <div class="recent-games">
-
-                <h2>Meus Jogos Recentes</h2>
-
-                <div class="games">
-
-                    <div class="game-card">
-
-                        <img src="img/crimson-desert.jpg"
-                            alt="Crimson Desert">
-
-                        <p>Crimson Desert</p>
-
-                    </div>
+          </div>
+        </div>
+      </div>
+      <h1>Minhas estatísticas</h1>
+      <div class="container-dados">
+      
+          <div class="dado">
+            <h4>Horas jogadas</h4>
+            <p>150.2h</p>
+          </div>
+          <div class="dado">
+            <h4>Conclusão</h4>
+            <p>52%</p>
+          </div>
+          <div class="dado">
+            <h4>último acesso</h4>
+            <p>Há 2 dias</p>
+          </div>
+      </div>
+    </div>
 
 
-                    <div class="game-card">
-
-                        <img src="img/red-dead-2.jpg"
-                            alt="Red Dead 2">
-
-                        <p>Red Dead 2</p>
-
-                    </div>
-
-
-                    <div class="game-card">
-
-                        <img src="img/spider-man.jpg"
-                            alt="Spider Man">
-
-                        <p>Spider Man</p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- INFORMAÇÕES DA CONTA -->
-            <div class="account">
-
-                <h2>Informações da Conta</h2>
-
-                <div class="account-card">
-
-                    <div class="row">
-                        <span>Email</span>
-                        <strong>playerone@game.com</strong>
-                    </div>
-
-                    <div class="line"></div>
-
-                    <div class="row">
-                        <span>Membro desde</span>
-                        <strong>Dezembro 2023</strong>
-                    </div>
-
-                    <div class="line"></div>
-
-                    <div class="row">
-                        <span>Plano</span>
-                        <strong class="premium">Premium</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
+  </main>
 </body>
 
 </html>

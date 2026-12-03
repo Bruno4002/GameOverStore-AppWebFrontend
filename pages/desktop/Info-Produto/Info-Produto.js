@@ -68,7 +68,7 @@ export class InfoProduto extends HTMLElement {
 
     this.querySelector('button.button').addEventListener('click', () => {
       adicionarGtaVi();
-      window.location.hash = 'carrinho';
+      window.location.hash = '/carrinho';
     });
   }
 }

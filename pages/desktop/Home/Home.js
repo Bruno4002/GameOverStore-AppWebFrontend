@@ -12,7 +12,7 @@ export class Home extends HTMLElement {
         <div class="cards">
           <h1>Em alta</h1>
             <div class="cards-grid">
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA IV</h4>
@@ -20,7 +20,7 @@ export class Home extends HTMLElement {
                 
               </app-card>
 
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
@@ -28,21 +28,21 @@ export class Home extends HTMLElement {
                 
               </app-card>
 
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
@@ -55,35 +55,35 @@ export class Home extends HTMLElement {
         <div class="cards">
           <h1>Promoções</h1>
             <div class="cards-grid">
-              <app-card>
+              <app-card class="card-game">
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-              <app-card>
+              <app-card class="card-game">
               
                 <img class="img-card" src="../../../assets/images/SpiderMan2.webp" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-              <app-card>
+              <app-card class="card-game">
               
                 <img class="img-card" src="../../../assets/images/CrimsonDesert.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-              <app-card>
+              <app-card class="card-game">
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-              <app-card>
+              <app-card class="card-game">
               
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
@@ -96,15 +96,15 @@ export class Home extends HTMLElement {
         <div class="cards">
           <h1>Lançamentos</h1>
             <div class="cards-grid">
-              <app-card>
-                
+              <app-card class="card-game">
+
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
                 
               </app-card>
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
@@ -112,21 +112,21 @@ export class Home extends HTMLElement {
                 
               </app-card>
 
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
                 <p>R$ 350,55</p>
                 
               </app-card>
-               <app-card>
+               <app-card class="card-game">
                
                 <img class="img-card" src="../../../assets/images/GTA6.jpg" alt="Game banner" > 
                 <h4>GTA VI</h4>
@@ -138,6 +138,14 @@ export class Home extends HTMLElement {
 
         </main>
         `;
+
+      const cards = this.querySelectorAll('.card-game');
+      cards.forEach((card) => {
+        card.addEventListener('click', () => {
+        window.location.hash = '/produto';
+      });
+    });
+        
   }
 }
 

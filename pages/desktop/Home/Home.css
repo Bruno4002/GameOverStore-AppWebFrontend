@@ -12,6 +12,10 @@
     padding-left: 1vw;
 }
 
+.card-game{
+    display: block;
+}
+
 .cards-grid{
     display: flex;
     flex-direction: row;

@@ -1,0 +1,266 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    padding-left: 1vw;
+    padding-right: 1vw;
+    padding-top: 1vw;
+}
+
+.carrossel{
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+}
+
+.logo{
+    width: 300px;
+    
+}
+
+main{
+    height: 100%;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80vh;
+}
+
+.main-content h1{
+    color: white;
+    padding-left: 1vw;
+}
+
+.info-produto{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* text-align: center; */
+    /* padding: 2vw; */
+    padding-top: 10vh;
+    color: white;
+    gap: 2vh;
+}
+
+.container-desc{
+    background-color: var(--color-main);
+    padding: 1vh;
+    padding-top: 2vh;
+    height: 25%;
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+}
+
+.container-desc p {
+    margin-top: 1vh;
+    color: var(--text-light);
+}
+
+.container-dados{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 1vh;
+    height: 45%;
+}
+
+.container-dados p {
+    margin-top: 1vh;
+    color: var(--text-light);
+}
+
+.dado{
+    background-color: var(--color-main);
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    height: 100%;
+    width: 30%;
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    padding: 1vw;
+}
+
+.dado p{
+    font-size: 20px;
+    color: white;
+}
+
+.secao-inicial{
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    height: 20%;
+    gap: 2vw;
+    font-size: 40px;
+}
+/* 
+.secao-inicial p{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+} */
+
+.button{
+    border: 0;
+    color: inherit;
+    font-family: inherit;
+    font-size: 18px;
+    text-align: center;
+    height: 7vh;
+    background-color: var(--color-button);
+    padding: 1vh;
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 1vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 20%;
+}
+
+
+.button:hover{
+    /* width: 15vw;  */
+    height: 8vh;
+    padding: 20px;
+}
+
+#conf{
+    background-color: var(--color-darkblue);
+    width: 25%;
+}
+
+.avaliacoes{
+    height: 30%;
+    color: white;
+    padding: 1vw;
+}
+
+.avaliacoes h4{
+    margin-top: 1vh;
+}
+
+.avaliacao{
+    width: 100%;
+}
+.avaliacao{
+    color: var(--text-light);;
+}
+
+@media (max-width: 768px) {
+  main,
+  .main-content {
+    height: auto;
+    min-height: auto;
+  }
+
+  .main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 0;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .main-content h1 {
+    padding: 0 4vw;
+    margin-top: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto; 
+    padding: 3vw 4vw;
+    gap: 1.5rem;
+    box-sizing: border-box;
+  }
+
+  .carrossel {
+    width: 100%;
+    height: auto;
+    gap: 0.75rem;
+  }
+
+  .logo {
+    width: 80px;
+  }
+
+  .info-produto {
+    width: 100%;
+    height: auto;
+    padding-top: 0;
+    gap: 1.25rem;
+  }
+
+  .container-desc {
+    height: auto; 
+    padding: 1rem;
+  }
+
+  .secao-inicial {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    gap: 0.75rem;
+  }
+
+  .secao-inicial p {
+    font-size: 28px;
+  }
+
+  .button,
+  #conf {
+    width: 120px;
+    font-size: 15px !important;
+  }
+
+  .container-dados {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin: 0 4vw;
+    height: auto; 
+  }
+
+  .dado {
+    flex: 1;
+    width: auto;
+    height: auto; 
+    padding: 0.75rem 0.5rem;
+    font-size: 13px;
+    box-sizing: border-box;
+  }
+
+  .dado p {
+    font-size: 16px;
+    margin-top: 0.5rem;
+  }
+
+  .avaliacoes {
+    height: auto;
+    padding: 0 4vw;
+    font-size: 13px;
+  }
+}

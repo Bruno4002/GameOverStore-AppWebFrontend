@@ -11,6 +11,8 @@ import { InfoProduto } from '../pages/desktop/Info-Produto/Info-Produto.js';
 import { Perfil } from '../pages/desktop/Perfil/Perfil.js';
 import { SobreNos } from '../pages/desktop/sobre-nos/Sobre-nos.js';
 import { Biblioteca } from '../pages/desktop/Biblioteca/Biblioteca.js';
+import { Carrinho } from '../pages/desktop/Carrinho/index.js';
+import { InfoProdutoSeu } from '../pages/desktop/Info-Produto-Seu/Info-Produto-Seu.js';
 // Central Registration of Web Components
 customElements.define('app-header', Header);
 customElements.define('app-footer', Footer);
@@ -27,6 +29,8 @@ customElements.define('info-produto', InfoProduto);
 customElements.define('perfil-teste', Perfil);
 customElements.define('sobre-nos', SobreNos);
 customElements.define('minha-biblioteca', Biblioteca);
+customElements.define('page-carrinho', Carrinho);
+customElements.define('info-produto-seu', InfoProdutoSeu);
 // Roteador
 const app = document.getElementById('app');
 const header = document.querySelector('app-header');
@@ -41,9 +45,10 @@ const routes = {
   '#/perfil': {component:'<perfil-teste></perfil-teste>' ,hideLayout: false},
   '#/sobre-nos': {component:'<sobre-nos></sobre-nos>' ,hideLayout: false},
   '#/biblioteca': {component:'<minha-biblioteca></minha-biblioteca>' ,hideLayout: false},
+  '#/carrinho': {component:'<page-carrinho></page-carrinho>' ,hideLayout: false},
+  '#/produto-seu': {component: '<info-produto-seu></info-produto-seu>', hideLayout: false},
 };
-
-function router() {
+function router() {  
   const route = routes[window.location.hash] || {
     component: '<page-home></page-home>',
     hideLayout: false

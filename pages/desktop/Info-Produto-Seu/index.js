@@ -1,0 +1,1 @@
+export { InfoProdutoSeu } from './Info-Produto-Seu';
