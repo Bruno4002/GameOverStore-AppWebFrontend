@@ -121,8 +121,6 @@
 }
 
 
-/* TÍTULO */
-
 .history-card h1 {
     text-align: center;
 
@@ -131,8 +129,6 @@
     margin-bottom: 22px;
 }
 
-
-/* TEXTO */
 
 .history-card p {
     font-size: 15px;
@@ -147,8 +143,6 @@
 }
 
 
-/* LINHA */
-
 .line {
     width: 100%;
 
@@ -159,8 +153,6 @@
     margin: 17px 0 11px;
 }
 
-
-/* MISSÃO */
 
 .history-card .mission {
     color: #45e62c;
