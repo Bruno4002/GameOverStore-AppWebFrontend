@@ -1,5 +1,5 @@
 .pagina-carrinho {
-  width: min(100% - 2rem, 48rem);
+  width: min(100% - 2rem, 60rem);
   margin: 2rem auto;
   padding: clamp(1rem, 4vw, 2rem);
   display: grid;
@@ -10,8 +10,16 @@
   border-radius: 15px;
 }
 
+.pagina-carrinho .conteudo-carrinho,
+.pagina-carrinho .itens-carrinho {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+
 .pagina-carrinho .estado-carrinho {
   color: var(--text-light);
+  overflow-wrap: anywhere;
 }
 
 .pagina-carrinho .resumo-carrinho {
@@ -27,12 +35,13 @@
 }
 
 .pagina-carrinho .acoes-carrinho:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   gap: 0.5rem;
 }
 
 .pagina-carrinho button {
+  min-height: 44px;
   padding: 0.5rem 0.75rem;
   border: 1px solid var(--color-border);
   border-radius: 0.5rem;
@@ -48,11 +57,22 @@
 }
 
 .pagina-carrinho .finalizacao-carrinho:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+  display: grid;
   gap: 0.75rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--color-border);
+  padding: 1rem;
+  background-color: var(--color-main);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+}
+
+@media (min-width: 769px) {
+  .pagina-carrinho .conteudo-carrinho:has(.finalizacao-carrinho:not([hidden])) {
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.65fr);
+    gap: 1.5rem;
+  }
+
+  .pagina-carrinho .acoes-carrinho:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+  }
 }
