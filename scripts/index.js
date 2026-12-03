@@ -4,6 +4,8 @@ import { Card } from '../components/card/index.js';
 import { Carousel } from '../components/carousel/index.js';
 import { Carouselinfo } from '../components/carousel-info/index.js';
 import { Article } from '../components/article/index.js';
+import { Login } from '../pages/desktop/Login/Login.js';
+import { Cadastro } from '../pages/desktop/Cadastro/Cadastro.js'
 import { Home } from '../pages/desktop/Home/index.js';
 import { InfoProduto } from '../pages/desktop/Info-Produto/Info-Produto.js';
 import { Perfil } from '../pages/desktop/Perfil/Perfil.js';
@@ -18,6 +20,8 @@ customElements.define('app-carouselinfo', Carouselinfo);
 customElements.define('app-article', Article);
 
 // Pages
+customElements.define('page-login', Login);
+customElements.define('page-cadastro', Cadastro);
 customElements.define('page-home', Home);
 customElements.define('info-produto', InfoProduto);
 customElements.define('perfil-teste', Perfil);
@@ -25,18 +29,27 @@ customElements.define('sobre-nos', SobreNos);
 customElements.define('minha-biblioteca', Biblioteca);
 // Roteador
 const app = document.getElementById('app');
+const header = document.querySelector('app-header');
+const footer = document.querySelector('app-footer');
 
 const routes = {
-  '': '<page-home></page-home>',
-  '#/': '<page-home></page-home>',
-  '#/produto': '<info-produto></info-produto>',
-  '#/perfil': '<perfil-teste></perfil-teste>',
-  '#/sobre-nos': '<sobre-nos></sobre-nos>',
-  '#/biblioteca': '<minha-biblioteca></minha-biblioteca>',
+  '': {component: '<page-login></page-login>', hideLayout: true},
+  '#/login': {component: '<page-login></page-login>', hideLayout: true},
+  '#/cadastro': {component: '<page-cadastro></page-cadastro>', hideLayout: true},
+  '#/': {component: '<page-home></page-home>', hideLayout: false},
+  '#/produto': {component: '<info-produto></info-produto>', hideLayout: false},
 };
 
 function router() {
-  app.innerHTML = routes[window.location.hash] || '<page-home></page-home>';
+  const route = routes[window.location.hash] || {
+    component: '<page-home></page-home>',
+    hideLayout: false
+  };
+
+  app.innerHTML = route.component;
+
+  header.style.display = route.hideLayout ? 'none' : 'block';
+  footer.style.display = 'block';
 //   window.scrollTo(0, 0);
 }
 
