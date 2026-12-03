@@ -38,6 +38,9 @@ const routes = {
   '#/cadastro': {component: '<page-cadastro></page-cadastro>', hideLayout: true},
   '#/': {component: '<page-home></page-home>', hideLayout: false},
   '#/produto': {component: '<info-produto></info-produto>', hideLayout: false},
+  '#/perfil': {component:'<perfil-teste></perfil-teste>' ,hideLayout: false},
+  '#/sobre-nos': {component:'<sobre-nos></sobre-nos>' ,hideLayout: false},
+  '#/biblioteca': {component:'<minha-biblioteca></minha-biblioteca>' ,hideLayout: false},
 };
 
 function router() {

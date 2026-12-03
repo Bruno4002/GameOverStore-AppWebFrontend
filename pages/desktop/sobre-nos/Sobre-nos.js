@@ -5,7 +5,7 @@ export class SobreNos extends HTMLElement {
        <main class="main-container">
 
         <div class="main-logo">
-            <img src="../../../assets/images/Logo.png" alt="Logo">
+            <img src="../../../assets/images/Logo.png" alt="Logo" width="200px">
         </div>
 
 

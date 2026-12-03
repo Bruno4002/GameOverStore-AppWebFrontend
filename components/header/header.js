@@ -15,7 +15,7 @@ template.innerHTML = `
         </ul>
         <input class="search" type="text" placeholder="Buscar jogos..">
       </div>
-        <a href="index.html">
+        <a href="#/home-page">
          <img src="../../../assets/images/Logo.png" alt="Logo"  width="140"> 
         </a>
     </nav>
