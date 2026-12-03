@@ -8,6 +8,7 @@ import { Home } from '../pages/desktop/Home/index.js';
 import { InfoProduto } from '../pages/desktop/Info-Produto/Info-Produto.js';
 import { Perfil } from '../pages/desktop/Perfil/Perfil.js';
 import { SobreNos } from '../pages/desktop/sobre-nos/Sobre-nos.js';
+import { Biblioteca } from '../pages/desktop/Biblioteca/Biblioteca.js';
 // Central Registration of Web Components
 customElements.define('app-header', Header);
 customElements.define('app-footer', Footer);
@@ -21,6 +22,7 @@ customElements.define('page-home', Home);
 customElements.define('info-produto', InfoProduto);
 customElements.define('perfil-teste', Perfil);
 customElements.define('sobre-nos', SobreNos);
+customElements.define('minha-biblioteca', Biblioteca);
 // Roteador
 const app = document.getElementById('app');
 
@@ -30,6 +32,7 @@ const routes = {
   '#/produto': '<info-produto></info-produto>',
   '#/perfil': '<perfil-teste></perfil-teste>',
   '#/sobre-nos': '<sobre-nos></sobre-nos>',
+  '#/biblioteca': '<minha-biblioteca></minha-biblioteca>',
 };
 
 function router() {

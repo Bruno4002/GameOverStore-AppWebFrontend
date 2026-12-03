@@ -1,0 +1,165 @@
+.library-container {
+  margin: 0 auto;
+  padding: 36px;
+  position: relative;
+  height: 100%;
+  z-index: 2;
+}
+
+.library-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.library-header h1 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.sort-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #d6e6ff;
+}
+
+.select-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.select-pill select {
+  appearance: none;
+  background-color: #0e4c9a;
+  color: #ffffff;
+  border: 1px solid #1c65bf;
+  border-radius: 14px;
+  padding: 5px 28px 5px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+.select-pill::after {
+  content: "▾";
+  position: absolute;
+  right: 11px;
+  font-size: 11px;
+  color: #ffffff;
+  pointer-events: none;
+}
+
+.card{
+    font-size: 20px;
+}
+
+.card p{
+    padding-left: 1vw;
+}
+
+.card h4{
+    padding-left: 1vw;
+}
+
+.games-grid{
+    display: flex;
+    flex-direction: column;
+    padding-top: 1vw;
+    gap: 2vh;
+    width: 100%;
+    color: white;
+    height: 100%;
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.img-card{
+    width: 100%;         
+    margin: 0;           
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+    height: 310px;
+}
+
+.game-card {
+  background-color: #0e4c9a;
+  border-radius: 6px;
+  padding: 8px 8px 12px 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.game-cover-box {
+  width: 100%;
+  aspect-ratio: 3 / 3.8;
+  background-color: #062857;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.game-cover-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.game-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 0 2px;
+}
+
+.game-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.game-status {
+  font-size: 10px;
+  color: #a3c4f3;
+}
+
+@media (max-width: 768px) {
+  
+   .img-card{
+    width: 100%;         
+    margin: 0;           
+    object-fit: cover;
+    object-position: top;
+    padding: 0;
+    height: 70px;
+}
+
+.card{
+    margin-bottom: 2vh;
+    padding: 1vw;
+    font-size: 8px;
+}
+}
