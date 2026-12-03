@@ -1,3 +1,5 @@
+import { adicionarGtaVi, jogoGtaVi } from '../Carrinho/estado.js';
+
 export class InfoProduto extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
@@ -15,7 +17,7 @@ export class InfoProduto extends HTMLElement {
           <img class="logo" src="../../../assets/images/GTA-6-Logo.png" alt="Game Logo">
         </div>
         <div class="info-produto">
-          <h1>GTA VI</h1>
+          <h1>${jogoGtaVi.nome}</h1>
           <div class="stats">
             <p>⭐ 4,8 | 1,2 mil avaliações | 🎮 Ação • Aventura • Mundo aberto</p>
           </div>
@@ -29,8 +31,8 @@ export class InfoProduto extends HTMLElement {
           </div>
           <div class="valor">
 
-            <p>R$ 350,55</p>
-            <a href="#/home-page"><p class="button">Adicionar ao carrinho</p></a>
+            <p>${jogoGtaVi.preco}</p>
+            <button type="button" class="button">Adicionar ao carrinho</button>
 
           </div>
           <div class="avaliacoes">
@@ -63,6 +65,11 @@ export class InfoProduto extends HTMLElement {
 
   </main>
         `;
+
+    this.querySelector('button.button').addEventListener('click', () => {
+      adicionarGtaVi();
+      window.location.hash = 'carrinho';
+    });
   }
 }
 
